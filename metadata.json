@@ -1,0 +1,6 @@
+{
+  "name": "LexIA Paraguay — Automatización Jurídica",
+  "description": "Plataforma LegalTech para investigación normativa y jurisprudencial paraguaya, análisis documental, gestión de expedientes y redacción forense con supervisión humana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
